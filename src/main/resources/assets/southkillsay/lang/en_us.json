@@ -1,0 +1,15 @@
+{
+  "category.southkillsay": "SouthKillSay",
+  "key.southkillsay.reload": "Reload KillSay messages",
+  "key.southkillsay.toggle": "Toggle KillSay",
+  "key.southkillsay.setChatModeKey": "Switch send mode",
+  "message.southkillsay.prefix": "[SouthKillSay] ",
+  "message.southkillsay.status": "KillSay status: %s",
+  "message.southkillsay.state.enabled": "enabled",
+  "message.southkillsay.state.disabled": "disabled",
+  "message.southkillsay.mode": "KillSay mode: %s",
+  "message.southkillsay.mode.packet": "packet",
+  "message.southkillsay.mode.chat": "chat",
+  "message.southkillsay.reload.success": "Messages reloaded, %s lines available.",
+  "message.southkillsay.reload.failure": "Failed to read message file."
+}

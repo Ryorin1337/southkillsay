@@ -1,0 +1,6 @@
+# KillSay新建文本文档。{name} 是击杀玩家名称占位符
+@{name} 一破！卧龙出山 你已被 XinXin 客户端击毙
+@{name} 双连！一战成名 你已被 XinXin 客户端击毙
+@{name} 三连！举世皆惊 你已被 XinXin 客户端击毙
+@{name} 四连！天下无敌 你已被 XinXin 客户端击毙
+@{name} 五连！诛天灭地 你已被 XinXin 客户端击毙

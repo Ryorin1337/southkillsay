@@ -1,0 +1,15 @@
+{
+  "category.southkillsay": "SouthKillSay",
+  "key.southkillsay.reload": "重载 KillSay 文本",
+  "key.southkillsay.toggle": "开关 KillSay",
+  "key.southkillsay.setChatModeKey": "切换发送模式",
+  "message.southkillsay.prefix": "[SouthKillSay] ",
+  "message.southkillsay.status": "KillSay 状态：%s",
+  "message.southkillsay.state.enabled": "开启",
+  "message.southkillsay.state.disabled": "关闭",
+  "message.southkillsay.mode": "KillSay 模式：%s",
+  "message.southkillsay.mode.packet": "发包",
+  "message.southkillsay.mode.chat": "聊天",
+  "message.southkillsay.reload.success": "文本已重载，共 %s 条可用。",
+  "message.southkillsay.reload.failure": "文本文件读取失败。"
+}

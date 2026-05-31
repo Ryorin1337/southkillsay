@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "southkillsay",
+	"version": "${version}",
+	"name": "Southkillsay",
+	"description": "yi po meng hu chu shan",
+	"authors": [
+		"zhangmengyuan"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "ACC",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.ryorin.southkillsay.SouthKillSay"
+		]
+	},
+	"mixins": [
+		"southkillsay.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
